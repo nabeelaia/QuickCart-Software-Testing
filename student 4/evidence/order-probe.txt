@@ -1,0 +1,5 @@
+stock=10 request=9 status=ACCEPTED remaining=1 paymentCalls=1
+stock=10 request=10 status=OUT_OF_STOCK remaining=10 paymentCalls=0
+stock=10 request=11 status=OUT_OF_STOCK remaining=10 paymentCalls=0
+stock at authorization=15
+declined: status=PAYMENT_DECLINED remaining=15 (expected 20)
